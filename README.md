@@ -20,7 +20,7 @@ and let the company manage accounts, permissions, model routing, cost and deploy
 
 <br/>
 
-### [⬇️ Download for macOS (Apple Silicon)](https://github.com/buzzni/saycode-desktop-releases/releases/download/v0.1.134/Saycode-0.1.134-arm64.dmg)
+### [⬇️ Download for macOS (Apple Silicon)](https://github.com/buzzni/saycode-desktop-releases/releases/download/v0.1.135/Saycode-0.1.135-arm64.dmg)
 
 *Signed & notarized DMG · auto-updates built in · no account needed to start*
 
