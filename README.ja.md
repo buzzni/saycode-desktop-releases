@@ -20,7 +20,7 @@
 
 <br/>
 
-### [⬇️ macOS 版をダウンロード (Apple Silicon)](https://github.com/buzzni/saycode-desktop-releases/releases/download/v0.1.142/Saycode-0.1.142-arm64.dmg)
+### [⬇️ macOS 版をダウンロード (Apple Silicon)](https://github.com/buzzni/saycode-desktop-releases/releases/download/v0.1.143/Saycode-0.1.143-arm64.dmg)
 
 *署名・公証済み DMG · 自動アップデート内蔵 · アカウント不要ですぐ開始*
 
